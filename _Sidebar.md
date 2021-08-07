@@ -1,4 +1,15 @@
-Main Page
-Meetings Schedule
-Collaboration spaces
-FAQ
+## Intro Page
+### Meetings
+### All about the paper
+* Contents and proposal
+* Collaboration framework
+### Collaboration
+*  Interoperable spaces
+1. GitHub
+2. Overleaf
+3. Zotero
+4. Slack
+* Other spaces
+5. Files in SharePoint
+6. Scheduling (email/calendar)
+### Frequently Asked Questions
