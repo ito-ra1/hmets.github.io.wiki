@@ -17,4 +17,4 @@
 |5|Checkpoint|WG|September 17|Deadline for status updates. Questions, and concerns can be addressed by CWG|
 |6|Meeting|CWG|October 15|Review 2nd draft and distribute final revision work|
 |10|Checkpoint|WG|October 22|Deadline for status updates. Questions, and concerns to be addressed by CWG|
-|13|Meeting|WG|November 6|Pre-submission meeting: Approve final version, statements of contribution, acknowledgements, other details.|
+|13|Meeting|CWG|November 6|Pre-submission meeting: Approve final version, statements of contribution, acknowledgements, other details.|
