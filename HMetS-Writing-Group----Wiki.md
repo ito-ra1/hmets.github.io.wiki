@@ -1,7 +1,5 @@
 # Harvestable Metadata Services WRITing Group
 
-The [HMetS-WG](https://www.worlddatasystem.org/community/working-groups/harvestable-metadata-service) will write a joint output (research paper/journal article). 
-
 ## Proposed Work Plan
 
 1. [Collaboration framework](https://wdsito.sharepoint.com/:w:/s/WDS-ITO/HMetS/EaJbV31jr45NjDMK7LMM88EBAlZW74uCeYF5QXeCJxiy4Q?e=eMXwCd): Process and tools for collaboration.
