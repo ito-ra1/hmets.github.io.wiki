@@ -1,7 +1,7 @@
 ## Intro Page
 ### [Meetings](https://github.com/ito-ra1/hmets.github.io/wiki/Meetings)
 ### All about the paper
-#### Paper contents and paper proposal
+#### [Paper contents and paper proposal](https://github.com/ito-ra1/hmets.github.io/wiki/Contents-and-Proposal)
 #### [Collaboration framework](https://wdsito.sharepoint.com/:w:/s/WDS-ITO/HMetS/EaJbV31jr45NjDMK7LMM88EBAlZW74uCeYF5QXeCJxiy4Q?e=eMXwCd)
 ### Collaboration
 ####  Interoperable spaces
