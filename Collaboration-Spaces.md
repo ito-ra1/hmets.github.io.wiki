@@ -1,9 +1,11 @@
 ## Interoperable spaces
 ### Overleaf
-### GitHub
+- [Biblatex documentation](http://linorg.usp.br/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf)
+
 ### Zotero
 [Zotero Library](https://www.zotero.org/groups/2597955/intelibrary_-_harvestable_metadata_services/library)
 
+### GitHub
 ## Non-Integrated Spaces
 ### Email/Calendar
 ### Zoom
