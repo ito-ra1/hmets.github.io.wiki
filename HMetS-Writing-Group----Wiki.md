@@ -6,7 +6,6 @@
 3. [Null-draft](https://www.dropbox.com/s/zfpt59k064ao1v2/HMetS-WG_UseCases_WorkingDraft.docx) (also on [Overleaf LaTeX](https://www.overleaf.com/7338692282sqjzhcrpgbkr))
 4. [Other working files](https://wdsito.sharepoint.com/:f:/s/WDS-ITO/HMetS/Ek2HYrq4CUdOv9iaOn0OTx8B91F4fk2xnOYlcIH5bVfkXQ?e=QFr3cG) on SharePoint.
 
-<a name="headers"/>
 ## Working Meetings
 ### Type
 - Meetings: Joint, synchronous sessions (e.g. Zoom).
