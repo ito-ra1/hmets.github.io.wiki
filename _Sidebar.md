@@ -2,7 +2,7 @@
 ### [Meetings](https://github.com/ito-ra1/hmets.github.io/wiki/Meetings)
 ### All about the paper
 #### [Paper contents and paper proposal](https://github.com/ito-ra1/hmets.github.io/wiki/Contents-and-Proposal)
-#### [Collaboration framework](https://wdsito.sharepoint.com/:w:/s/WDS-ITO/HMetS/EaJbV31jr45NjDMK7LMM88EBAlZW74uCeYF5QXeCJxiy4Q?e=eMXwCd)
+#### [Collaboration framework](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Framework)
 ### [Collaboration](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces)
 ####  [Interoperable spaces](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces#interoperable-spaces)
 1. [Overleaf](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces#overleaf)
