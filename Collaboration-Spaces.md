@@ -1,5 +1,6 @@
 ## Overleaf
 Using Overleaf with the HMetS Writing Group: Video explainer
+
 [Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
 
 ## Zoom
