@@ -7,7 +7,7 @@ Using Overleaf with the HMetS Writing Group: Video explainer
 [Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
 
 ## Zoom
-*Room:* [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
+**Room:** [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
 - Meeting ID: 833 6965 6006
 - Password: 588758
 
