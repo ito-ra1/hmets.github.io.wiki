@@ -1,8 +1,7 @@
 ## [You Are Home](https://github.com/ito-ra1/hmets.github.io/wiki)
 ### [Meetings](https://github.com/ito-ra1/hmets.github.io/wiki/Meetings)
-### All about the paper
-#### [Paper contents and paper proposal](https://github.com/ito-ra1/hmets.github.io/wiki/Contents-and-Proposal)
-#### [Collaboration framework](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Framework)
+### [Paper contents and paper proposal](https://github.com/ito-ra1/hmets.github.io/wiki/Contents-and-Proposal)
+### [Collaboration framework](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Framework)
 ### [Spaces](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces)
 1. [Zoom meeting room](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces#zoom)
 2. [Overleaf](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces#overleaf)
