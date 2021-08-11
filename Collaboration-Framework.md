@@ -20,9 +20,14 @@ This group will follow authorship practices outlined by the [ICMJE](https://www.
 >_Conversations around negotiating authorship should begin early in the life of a project, and changes in status and order may occur multiple times throughout the process up to the date of publication. Therefore maintaining a record of meetings, project agreements/contracts, and discussions can help to remind authors of the history of the agreements to date and to provide the framework for completing authorship contribution requirements for journal submission._
 
 ## References
-Guidelines & Recommendations
+### Guidelines & Recommendations
+
 This collaboration plan is based on the following guidelines and recommendations for collaborative research:
-•	Frassl, Marieke A., David P. Hamilton, Blaize A. Denfeld, Elvira de Eyto, Stephanie E. Hampton, Philipp S. Keller, Sapna Sharma, et al. “Ten Simple Rules for Collaboratively Writing a Multi-Authored Paper.” PLOS Computational Biology 14, no. 11 (November 15, 2018): e1006508. https://doi.org/10.1371/journal.pcbi.1006508.
-•	ICMJE. “Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals.” International Committee of Medical Journal Editors, 2019. Accessed March 31, 2021. http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html. 
-•	NISO. “Implementing CRediT.” CRediT (blog). Accessed March 31, 2021. http://credit.niso.org/implementing-credit/.
-•	Pennington, Deana D. “Collaborative, Cross-Disciplinary Learning and Co-Emergent Innovation in EScience Teams.” Earth Science Informatics 4, no. 2 (June 1, 2011): 55–68. https://doi.org/10.1007/s12145-011-0077-4.
+
+Frassl, Marieke A., David P. Hamilton, Blaize A. Denfeld, Elvira de Eyto, Stephanie E. Hampton, Philipp S. Keller, Sapna Sharma, et al. “Ten Simple Rules for Collaboratively Writing a Multi-Authored Paper.” PLOS Computational Biology 14, no. 11 (November 15, 2018): e1006508. https://doi.org/10.1371/journal.pcbi.1006508.
+
+ICMJE. “Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals.” International Committee of Medical Journal Editors, 2019. Accessed March 31, 2021. http://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html. 
+
+NISO. “Implementing CRediT.” CRediT (blog). Accessed March 31, 2021. http://credit.niso.org/implementing-credit/.
+
+Pennington, Deana D. “Collaborative, Cross-Disciplinary Learning and Co-Emergent Innovation in EScience Teams.” Earth Science Informatics 4, no. 2 (June 1, 2011): 55–68. https://doi.org/10.1007/s12145-011-0077-4.
