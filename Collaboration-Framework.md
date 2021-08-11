@@ -16,7 +16,7 @@ We will use the [Task Tracking and Author Roles](https://wdsito.sharepoint.com/:
 - The 'Tasks' sheet will break the work done into do-able chunks
 - The 'CRediT roles' sheet will be where we keep track of contributions
 
-This group will follow the recommendations by the Committee on Publication Ethics (COPE): 
+This group will follow the [recommendations by the Committee on Publication Ethics](https://publicationethics.org/files/Authorship_DiscussionDocument.pdf) (COPE): 
 >_Conversations around negotiating authorship should begin early in the life of a project, and changes in status and order may occur multiple times throughout the process up to the date of publication. Therefore maintaining a record of meetings, project agreements/contracts, and discussions can help to remind authors of the history of the agreements to date and to provide the framework for completing authorship contribution requirements for journal submission._
  
 ## Bibliography management
