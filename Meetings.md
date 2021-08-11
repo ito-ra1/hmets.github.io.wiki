@@ -1,5 +1,5 @@
 ## Working Meetings
-### Type
+### Type of meetings
 - **Meetings**: Joint, synchronous sessions (e.g. Zoom).
 - **Checkpoints**: Asynchronous instance (e.g. via Slack and/or Overleaf) for members to send their progress updates, ask questions, share and resolve obstacles. Optionally, CWG may decide to meet via Zoom instead.
 
