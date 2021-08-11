@@ -1,5 +1,5 @@
 ## [You Are Home](https://github.com/ito-ra1/hmets.github.io/wiki)
-1. ### [Meetings](https://github.com/ito-ra1/hmets.github.io/wiki/Meetings)
+### [Meetings](https://github.com/ito-ra1/hmets.github.io/wiki/Meetings)
 ### [Paper contents and paper proposal](https://github.com/ito-ra1/hmets.github.io/wiki/Contents-and-Proposal)
 ### [Collaboration framework](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Framework)
 ### [Spaces](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces)
