@@ -3,6 +3,8 @@ Using Overleaf with the HMetS Writing Group: Video explainer
 
 [Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
 
+![Diagram shows how Overleaf is synced with a Zotero library and a GitHub repository](https://github.com/ito-ra1/hmets.github.io/blob/master/Sync_Platforms.png)
+
 ## Zoom
 *Room:* [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
 - Meeting ID: 833 6965 6006
