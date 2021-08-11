@@ -1,11 +1,17 @@
-## Interoperable spaces
-### Overleaf
-- [Biblatex documentation](http://linorg.usp.br/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf)
+## Overleaf
+Using Overleaf with the HMetS Writing Group: Video explainer
+[Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
 
-### Zotero
- 
-## Bibliography management
-All the references/cited works are kept in a dedicated Zotero account, [hmets](https://www.zotero.org/hmets/library). To add citations to the text, you have a few options:
+## Zoom
+*Room:* [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
+- Meeting ID: 833 6965 6006
+- Password: 588758
+
+## Zotero
+Overleaf and Zotero are synced: Overleaf grabs the project's bibliographic metadata from our dedicated Zotero account, [hmets](https://www.zotero.org/hmets/library). The resulting .bib file is built into the LaTeX (.tex) file via [BibLaTeX](http://linorg.usp.br/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf), and it can be updated with new changes to the library with one click.
+  
+### Bibliography management
+To add citations to the text, you have a few options:
 1. Log in to the Zotero account directly and add the records you need to the user library "My Library" (_not_ the group library). After doing that, you'll have to update the `references.bib` file in Overleaf for your references to appear in the `\cite{}` drop-down menu.
 2. If you prefer, you can leave a placeholder in the text where the citation should go, highlight it and add a note with the reference. Someone else (most likely Alicia) will add the reference and format the citation as soon as they see it.
 3. Otherwise, you can just email your text (in any format) to Alicia at _'ito-ra1' at 'oceannetworks' dot 'ca'_ and she'll format and add it to the section where it belongs, including references/citations. 
@@ -15,19 +21,11 @@ If you do create any new records in Zotero, please try to add as much informatio
 ![: Browser view of the “Add By Identifier” function in Zotero (browser view) pops up an input field for any of the following identifiers: URL, DOI, PMID, arXiv ID or ISBN](https://github.com/ito-ra1/hmets.github.io/blob/master/zotero.jpg)
 _Screenshot 1: Browser view of the “Add By Identifier” function in Zotero (browser view). The 'magic wand' button pops up an input field for any of the following identifiers: URL, DOI, PMID, arXiv ID or ISBN._
 
-
-
-### GitHub
+## GitHub
 
 Overleaf is synced with the [Harvestable Metadata Services Development](https://github.com/ito-ra1/Harvestable-Metadata-Services-Development) repository on GitHub. Every commit from Overleaf is saved [here](https://github.com/ito-ra1/Harvestable-Metadata-Services-Development/commits/main/HMetSmanuscript.tex) (view history to find older versions).
 
-## Non-Integrated Spaces
-### Zoom
-*Room:* [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
-- Meeting ID: 833 6965 6006
-- Password: 588758
-
-### SharePoint
+## SharePoint
 [Sharepoint Folder](https://wdsito.sharepoint.com/:f:/s/WDS-ITO/HMetS/Ek2HYrq4CUdOv9iaOn0OTx8B91F4fk2xnOYlcIH5bVfkXQ?e=QFr3cG) containing:
 - [Task Tracking & Author Roles](https://wdsito.sharepoint.com/:x:/s/WDS-ITO/HMetS/ES0S-93MXOJIq-hmLEOGciQBaulxzgILPjy_iNvtQs9brQ?e=81Z98n) (spreadsheet)
 - [Paper proposal](https://wdsito.sharepoint.com/:w:/s/WDS-ITO/HMetS/EbADsn_EY7dPjw2wWAk7f1kBeKNlDpNG5ljY1VaGhbnGDA?e=JObn0Q). Draft proposal of the paper for discussion and agreement in group. An outline with (proposed) sections and bulletpoint-like description of their contents.|
