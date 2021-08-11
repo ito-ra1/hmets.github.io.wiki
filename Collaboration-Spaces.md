@@ -1,12 +1,10 @@
 ![Diagram shows how Overleaf is synced with a Zotero library and a GitHub repository](https://github.com/ito-ra1/hmets.github.io/blob/master/Sync_Platforms.png)
-_Figure: Overleaf is linked with a GitHub account where changes can be pushed and stored. Bibliographic metadata is pulled from a dedicated Zotero user._
+_Figure: Overleaf is linked with a GitHub account where changes can be pushed and stored. Bibliographic metadata is pulled from a dedicated Zotero user library (hmets)._
 
 ## Overleaf
 Using Overleaf with the HMetS Writing Group: Video explainer
 
 [Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
-
-
 
 ## Zoom
 *Room:* [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
