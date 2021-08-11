@@ -3,7 +3,7 @@ There is a very raw, working draft of the use cases description. The full text o
 
 ## Publication Venue and Preprint Plans
 
-1.	Data Science Journal:
+1.	[Data Science Journal](https://datascience.codata.org/about/submissions/):
 - Research paper: 8 000 words
 - Publication fees (USD$ 350) due upon acceptance 
 - Harvard citation style: There’s a DSJ .csl file in the Zotero styles repository, and the LaTeX/Overleaf file has been set up to output the required style as well.
