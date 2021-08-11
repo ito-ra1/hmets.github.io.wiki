@@ -16,7 +16,8 @@ We will use the [Task Tracking and Author Roles](https://wdsito.sharepoint.com/:
 - The 'Tasks' sheet will break the work done into do-able chunks
 - The 'CRediT roles' sheet will be where we keep track of contributions
 
-> This group will follow the recommendations by the Committee on Publication Ethics (COPE): “Conversations around negotiating authorship should begin early in the life of a project, and changes in status and order may occur multiple times throughout the process up to the date of publication. Therefore maintaining a record of meetings, project agreements/contracts, and discussions can help to remind authors of the history of the agreements to date and to provide the framework for completing authorship contribution requirements for journal submission.”
+This group will follow the recommendations by the Committee on Publication Ethics (COPE): 
+>_Conversations around negotiating authorship should begin early in the life of a project, and changes in status and order may occur multiple times throughout the process up to the date of publication. Therefore maintaining a record of meetings, project agreements/contracts, and discussions can help to remind authors of the history of the agreements to date and to provide the framework for completing authorship contribution requirements for journal submission._
  
 ## Bibliography management
 All the references/cited works are kept in the InTeLibrary (Zotero). If you create any new records, please try to add as much information as possible to each record you create. For best results, you can import records using the “Add By Identifier” function. Zotero can use various identifiers to harvest the metadata from library databases (see Screenshot 1). At a minimum, please enter a year, author and title so that Alicia can look up the reference and complete the record.
