@@ -3,6 +3,18 @@
 - [Biblatex documentation](http://linorg.usp.br/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf)
 
 ### Zotero
+ 
+## Bibliography management
+All the references/cited works are kept in a dedicated Zotero account, [hmets](https://www.zotero.org/hmets/library). To add citations to the text, you have a few options:
+1. Log in to the Zotero account directly and add the records you need to the user library "My Library" (_not_ the group library). After doing that, you'll have to update the `references.bib` file in Overleaf for your references to appear in the `\cite{}` drop-down menu.
+2. If you prefer, you can leave a placeholder in the text where the citation should go, highlight it and add a note with the reference. Someone else (most likely Alicia) will add the reference and format the citation as soon as they see it.
+3. Otherwise, you can just email your text (in any format) to Alicia at ito-ra1@oceannetworks.com and she'll format and add it to the section where it belongs, including references/citations. 
+
+If you do create any new records in Zotero, please try to add as much information as possible to each record you create. For best results, you can import records using the “Add By Identifier” function. Zotero can use various identifiers to harvest the metadata from library databases (see Screenshot 1). At a minimum, please enter a year, author and title so that Alicia can look up the reference and complete the record.
+Screenshot 1: Browser view of the “Add By Identifier” function in Zotero (browser view) pops up an input field for any of the following identifiers: URL, DOI, PMID, arXiv ID or ISBN.
+![: Browser view of the “Add By Identifier” function in Zotero (browser view) pops up an input field for any of the following identifiers: URL, DOI, PMID, arXiv ID or ISBN](https://github.com/ito-ra1/hmets.github.io/blob/master/zotero.jpg)
+
+
 [Zotero Library](https://www.zotero.org/groups/2597955/intelibrary_-_harvestable_metadata_services/library)
 
 ### GitHub
