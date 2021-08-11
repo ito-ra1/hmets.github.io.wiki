@@ -11,17 +11,13 @@ Harvard citation style: There’s a DSJ .csl file in the Zotero styles repositor
 2.	Other journals?
 
 ## Authorship and Contributions
-This group will follow authorship practices outlined by the ICMJE and Casrai/NISO: We will use this spreadsheet to keep track of author roles and contributions.
+We will use this spreadsheet to keep track of author roles and contributions.
 We will use the [Task Tracking and Author Roles](https://wdsito.sharepoint.com/:x:/s/WDS-ITO/HMetS/ES0S-93MXOJIq-hmLEOGciQBaulxzgILPjy_iNvtQs9brQ?e=6KKQhw) spreadsheet to keep track of our progress:
 - The 'Tasks' sheet will break the work done into do-able chunks
 - The 'CRediT roles' sheet will be where we keep track of contributions
 
-This group will follow the [recommendations by the Committee on Publication Ethics](https://publicationethics.org/files/Authorship_DiscussionDocument.pdf) (COPE): 
+This group will follow authorship practices outlined by the [ICMJE](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) and [Casrai/NISO](http://credit.niso.org/implementing-credit/). Most importantly, we will attend to the [recommendations by the Committee on Publication Ethics](https://publicationethics.org/files/Authorship_DiscussionDocument.pdf) (COPE): 
 >_Conversations around negotiating authorship should begin early in the life of a project, and changes in status and order may occur multiple times throughout the process up to the date of publication. Therefore maintaining a record of meetings, project agreements/contracts, and discussions can help to remind authors of the history of the agreements to date and to provide the framework for completing authorship contribution requirements for journal submission._
- 
-## Bibliography management
-All the references/cited works are kept in the InTeLibrary (Zotero). If you create any new records, please try to add as much information as possible to each record you create. For best results, you can import records using the “Add By Identifier” function. Zotero can use various identifiers to harvest the metadata from library databases (see Screenshot 1). At a minimum, please enter a year, author and title so that Alicia can look up the reference and complete the record.
-Screenshot 1: Browser view of the “Add By Identifier” function in Zotero (browser view) pops up an input field for any of the following identifiers: URL, DOI, PMID, arXiv ID or ISBN.
 
 ## References
 Guidelines & Recommendations
