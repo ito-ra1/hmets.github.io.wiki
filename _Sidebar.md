@@ -1,4 +1,4 @@
-## Intro Page
+## You Are Home
 ### [Meetings](https://github.com/ito-ra1/hmets.github.io/wiki/Meetings)
 ### All about the paper
 #### [Paper contents and paper proposal](https://github.com/ito-ra1/hmets.github.io/wiki/Contents-and-Proposal)
