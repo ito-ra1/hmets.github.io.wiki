@@ -6,9 +6,15 @@
 [Zotero Library](https://www.zotero.org/groups/2597955/intelibrary_-_harvestable_metadata_services/library)
 
 ### GitHub
+
+Overleaf is synced with the [Harvestable Metadata Services Development](https://github.com/ito-ra1/Harvestable-Metadata-Services-Development) repository on GitHub. Every commit from Overleaf is saved [here](https://github.com/ito-ra1/Harvestable-Metadata-Services-Development/commits/main/HMetSmanuscript.tex) (view history to find older versions).
+
 ## Non-Integrated Spaces
-### Email/Calendar
 ### Zoom
+*Room:* [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
+Meeting ID: 833 6965 6006
+Password: 588758
+
 ### SharePoint
 [Sharepoint Folder](https://wdsito.sharepoint.com/:f:/s/WDS-ITO/HMetS/Ek2HYrq4CUdOv9iaOn0OTx8B91F4fk2xnOYlcIH5bVfkXQ?e=QFr3cG) containing:
 - [Task Tracking & Author Roles](https://wdsito.sharepoint.com/:x:/s/WDS-ITO/HMetS/ES0S-93MXOJIq-hmLEOGciQBaulxzgILPjy_iNvtQs9brQ?e=81Z98n) (spreadsheet)
