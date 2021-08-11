@@ -11,11 +11,11 @@ All the references/cited works are kept in a dedicated Zotero account, [hmets](h
 3. Otherwise, you can just email your text (in any format) to Alicia at ito-ra1@oceannetworks.com and she'll format and add it to the section where it belongs, including references/citations. 
 
 If you do create any new records in Zotero, please try to add as much information as possible to each record you create. For best results, you can import records using the “Add By Identifier” function. Zotero can use various identifiers to harvest the metadata from library databases (see Screenshot 1). At a minimum, please enter a year, author and title so that Alicia can look up the reference and complete the record.
-Screenshot 1: Browser view of the “Add By Identifier” function in Zotero (browser view) pops up an input field for any of the following identifiers: URL, DOI, PMID, arXiv ID or ISBN.
+
 ![: Browser view of the “Add By Identifier” function in Zotero (browser view) pops up an input field for any of the following identifiers: URL, DOI, PMID, arXiv ID or ISBN](https://github.com/ito-ra1/hmets.github.io/blob/master/zotero.jpg)
+_Screenshot 1: Browser view of the “Add By Identifier” function in Zotero (browser view) pops up an input field for any of the following identifiers: URL, DOI, PMID, arXiv ID or ISBN._
 
 
-[Zotero Library](https://www.zotero.org/groups/2597955/intelibrary_-_harvestable_metadata_services/library)
 
 ### GitHub
 
