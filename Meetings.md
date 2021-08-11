@@ -6,7 +6,7 @@
 ### Groups
 - **WG-Coord** = Co-chairs and ITO.
 - **CWG** = Core writing group, made up of co-chairs, ITO, and other coordination volunteers from the WG.
-- **WG** = All writers (w). For w = WG ∉ CWG: w has time to contribute to the writing, but not form part of the CWG. w may ofc attend CWG if they so choose, but they don't make an active or regular contribution to it.
+- **WG** = All writers (w). For w ∉ WG: w has time to contribute to the writing, but not form part of the CWG. w may ofc attend CWG if they so choose, but they don't make an active or regular contribution to it.
 
 |#|Type|Group|Target date|Goals|
 |---|---|---|---|---|
