@@ -8,4 +8,3 @@
 2. [Zotero](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces#zotero)
 3. [GitHub](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces#github)
 6. [Files in SharePoint](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces#sharepoint)
-### [Frequently Asked Questions]()
