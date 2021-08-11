@@ -24,10 +24,8 @@ Overleaf is synced with the [Harvestable Metadata Services Development](https://
 ## Non-Integrated Spaces
 ### Zoom
 *Room:* [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
-
-Meeting ID: 833 6965 6006
-
-Password: 588758
+- Meeting ID: 833 6965 6006
+- Password: 588758
 
 ### SharePoint
 [Sharepoint Folder](https://wdsito.sharepoint.com/:f:/s/WDS-ITO/HMetS/Ek2HYrq4CUdOv9iaOn0OTx8B91F4fk2xnOYlcIH5bVfkXQ?e=QFr3cG) containing:
