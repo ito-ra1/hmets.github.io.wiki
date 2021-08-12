@@ -1,20 +1,23 @@
 ## Overview
-There is a very raw, working draft of the use cases description. The full text of the document is in a separate file (here) and LaTeX-PDF version of the same is on Overleaf. To August 6, 2021, the Overleaf version is the most up to date.  The Proposal contains the proposed sections and contents, including a proposed methodology, and it can be found at HMetS_CaseStudy_Proposal-Structure.docx.
+The full text of the document as a LaTeX-PDF version can be viewed on Overleaf. To August 13, 2021, the Overleaf version is the most up to date.  The Paper proposal contains the proposed sections and contents, including a proposed methodology, and it can be found here.
+
+The HMetS-WG is preparing a Research Paper for publication at the Data Science Journal. This section of the wiki outlines the framework collaboration, in particular our approach to collaboration, contribution and progress tracking.
 
 ## Publication Venue and Preprint Plans
 
 1.	[Data Science Journal](https://datascience.codata.org/about/submissions/):
 - Research paper: 8 000 words
 - Publication fees (USD$ 350) due upon acceptance 
-- Harvard citation style: There’s a DSJ .csl file in the Zotero styles repository, and the LaTeX/Overleaf file has been set up to output the required style as well.
 
 2.	Other journals?
 
 ## Authorship and Contributions
-We will use this spreadsheet to keep track of author roles and contributions.
-We will use the [Task Tracking and Author Roles](https://wdsito.sharepoint.com/:x:/s/WDS-ITO/HMetS/ES0S-93MXOJIq-hmLEOGciQBaulxzgILPjy_iNvtQs9brQ?e=6KKQhw) spreadsheet to keep track of our progress:
+
+We will use the [Task Tracking and Author Roles](https://wdsito.sharepoint.com/:x:/s/WDS-ITO/HMetS/ES0S-93MXOJIq-hmLEOGciQBaulxzgILPjy_iNvtQs9brQ?e=6KKQhw) spreadsheet to keep track of author roles and contributions, and our overall progress:
 - The 'Tasks' sheet will break the work done into do-able chunks
 - The 'CRediT roles' sheet will be where we keep track of contributions
+
+For more details on the writing process, including sub-groups and sessions, please view the [Meetings](https://github.com/ito-ra1/hmets.github.io/wiki/Meetings) section of this wiki.
 
 This group will follow authorship practices outlined by the [ICMJE](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html) and [Casrai/NISO](http://credit.niso.org/implementing-credit/). Most importantly, we will attend to the [recommendations by the Committee on Publication Ethics](https://publicationethics.org/files/Authorship_DiscussionDocument.pdf) (COPE): 
 >_Conversations around negotiating authorship should begin early in the life of a project, and changes in status and order may occur multiple times throughout the process up to the date of publication. Therefore maintaining a record of meetings, project agreements/contracts, and discussions can help to remind authors of the history of the agreements to date and to provide the framework for completing authorship contribution requirements for journal submission._
