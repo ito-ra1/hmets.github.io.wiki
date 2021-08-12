@@ -8,6 +8,8 @@
 - **CWG** = Core writing group, made up of co-chairs, ITO, and other coordination volunteers from the WG.
 - **WG** = All writers (w). For w ∉ WG: w has time to contribute to the writing, but not form part of the CWG. w may ofc attend CWG if they so choose, but they don't make an active or regular contribution to it.
 
+### [Meeting Agendas](https://github.com/ito-ra1/hmets.github.io/wiki/Meeting-Agendas)
+
 |#|Type|Group|Target date|Goals|
 |---|---|---|---|---|
 |1|Meeting|WG-Coord|April 27|Review & refine group's proposed work plan|
