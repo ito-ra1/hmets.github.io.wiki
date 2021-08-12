@@ -14,10 +14,10 @@
 |#|Type|Group|Target date|Goals|
 |---|---|---|---|---|
 |1|Meeting|WG-Coord|April 27|Review & refine group's proposed work plan|
-|2|Meeting|CWG|**August 13**|Review null-draft & approve work plan; assign roles/sections to writers|
-|3|_Checkpoint_|WG|**August 27**|Deadline for status updates. Questions, and concerns can be addressed by CWG|
-|4|Meeting|CWG|**September 10**|Review 1st draft, address issues|
-|5|_Checkpoint_|WG|**September 17**|Deadline for status updates. Questions, and concerns can be addressed by CWG|
-|6|_Meeting_|CWG|**October 15**|Review 2nd draft and distribute final revision work|
-|10|_Checkpoint_|WG|**October 22**|Deadline for status updates. Questions, and concerns to be addressed by CWG|
-|13|_Final Meeting_|CWG|**November 6**|Pre-submission meeting: Approve final version, statements of contribution, acknowledgements, other details.|
+|2|**Meeting**|CWG|**August 13**|Review null-draft & approve work plan; assign roles/sections to writers|
+|3|_Checkpoint_|WG|**August 27**|_Deadline for status updates. Questions, and concerns can be addressed by CWG_|
+|4|**Meeting**|CWG|**September 10**|Review 1st draft, address issues|
+|5|_Checkpoint_|WG|**September 17**|_Deadline for status updates. Questions, and concerns can be addressed by CWG_|
+|6|**Meeting**|CWG|**October 15**|Review 2nd draft and distribute final revision work|
+|10|_Checkpoint_|WG|**October 22**|_Deadline for status updates. Questions, and concerns to be addressed by CWG_|
+|13|**Final Meeting**|CWG|**November 6**|Pre-submission meeting: Approve final version, statements of contribution, acknowledgements, other details.|
