@@ -1,17 +1,22 @@
 ![Diagram shows how Overleaf is synced with a Zotero library and a GitHub repository](https://github.com/ito-ra1/hmets.github.io/blob/master/Sync_Platforms.png)
-_Figure: Overleaf is linked with a GitHub account where changes can be pushed and stored. Bibliographic metadata is pulled from a dedicated Zotero user library (hmets)._
-
-## Overleaf
-Using Overleaf with the HMetS Writing Group
-
-[LaTeX Cheat Sheet](https://www.overleaf.com/latex/templates/a-quick-guide-to-latex-overleaf-version/bphpqrdgjyqy) (PDF, Overleaf)
-
-[Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
+_Figure 1: Overleaf is linked with a GitHub account where changes can be pushed and stored. Bibliographic metadata is pulled from a dedicated Zotero user library (hmets)._
 
 ## Zoom
 **Room:** [HMetS Writing Group](https://uvic.zoom.us/j/83369656006?pwd=SEwrajE5ZkxmSGlNcTVzR0dUclNOUT09)
 - Meeting ID: 833 6965 6006
 - Password: 588758
+
+## Overleaf
+Using Overleaf with the HMetS Writing Group
+
+[LaTeX Cheat Sheet](https://www.overleaf.com/latex/templates/a-quick-guide-to-latex-overleaf-version/bphpqrdgjyqy) (PDF, Overleaf) with the basic markup (= all you'll need) to use LaTeX on Overleaf.
+
+[Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
+
+1. The interface
+![](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_01.jpg)
+
+
 
 ## Zotero
 Overleaf and Zotero are synced: Overleaf grabs the project's bibliographic metadata from our dedicated Zotero account, [hmets](https://www.zotero.org/hmets/library). The resulting .bib file is built into the LaTeX (.tex) file via [BibLaTeX](http://linorg.usp.br/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf), and it can be updated with new changes to the library with one click.
