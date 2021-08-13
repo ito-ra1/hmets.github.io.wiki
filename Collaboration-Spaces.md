@@ -3,7 +3,9 @@ _Figure: Overleaf is linked with a GitHub account where changes can be pushed an
 
 ## Overleaf
 Using Overleaf with the HMetS Writing Group
+
 [LaTeX Cheat Sheet](https://www.overleaf.com/latex/templates/a-quick-guide-to-latex-overleaf-version/bphpqrdgjyqy) (PDF, Overleaf)
+
 [Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
 
 ## Zoom
