@@ -13,14 +13,27 @@ Using Overleaf with the HMetS Writing Group
 
 [Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
 
-1. The interface
-![](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_01.jpg)
+1. The text editing interface
+![Screenshot shows the Overleaf editing interface](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_01.jpg)
+![Screenshot with arrows and text shows interface functionality: Find code passage in PDF text and vice-versa](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_02.jpg)
+![Screenshot of Overleaf editor's left-hand panel: Files in project (top); Document outline (bottom)](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_03.jpg)
+![Screenshot of Overleaf editor shows how to toggle between code view and rich text format view](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_04.jpg)
 
+2. Adding Comments
 
+![Overleaf screenshot with explanatory text: How to add Google Docs-like comments into text (code view only)](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_05.jpg)
+![Overleaf screenshot with explanatory text: Code can be commented out with '%', common usage of percent sign must be preceded by escape character '\'](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_06.jpg]
+
+3. Saving Changes
+
+![Screenshot showing Overleaf text editing interface and change history](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_09.jpg)
+![Diagram with screenshots showing how to save changes in GitHub](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_10.jpg)
 
 ## Zotero
+![Screenshot shows how Overleaf syncs from Zotero library](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_08.jpg)
+
 Overleaf and Zotero are synced: Overleaf grabs the project's bibliographic metadata from our dedicated Zotero account, [hmets](https://www.zotero.org/hmets/library). The resulting .bib file is built into the LaTeX (.tex) file via [BibLaTeX](http://linorg.usp.br/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf), and it can be updated with new changes to the library with one click.
-  
+
 ### Bibliography management
 To add citations to the text, you have a few options:
 1. Log in to the Zotero account directly and add the records you need to the user library "My Library" (_not_ the group library). After doing that, you'll have to update the `references.bib` file in Overleaf for your references to appear in the `\cite{}` drop-down menu.
