@@ -18,11 +18,10 @@ Using Overleaf with the HMetS Writing Group
 ![Screenshot with arrows and text shows interface functionality: Find code passage in PDF text and vice-versa](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_02.jpg)
 ![Screenshot of Overleaf editor's left-hand panel: Files in project (top); Document outline (bottom)](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_03.jpg)
 ![Screenshot of Overleaf editor shows how to toggle between code view and rich text format view](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_04.jpg)
+Code is commented out with '\%', common usage of percent sign must be preceded by escape character '\\'
 
 2. Adding Comments
-
 ![Overleaf screenshot with explanatory text: How to add Google Docs-like comments into text (code view only)](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_05.jpg)
-![Overleaf screenshot with explanatory text: Code can be commented out with '\%', common usage of percent sign must be preceded by escape character '\\'](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_06.jpg)
 
 3. Saving Changes
 
