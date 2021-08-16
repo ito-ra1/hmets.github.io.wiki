@@ -44,6 +44,7 @@ _Figure 8: If you also would like to save a version to GitHub, you can do so thr
 _Figure 9: Overleaf and Zotero are synced: Overleaf grabs the project's bibliographic metadata from our dedicated Zotero account, [hmets](https://www.zotero.org/hmets/library). The resulting .bib file is built into the LaTeX (.tex) file via [BibLaTeX](http://linorg.usp.br/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf), and it can be updated with new changes to the library with one click._
 
 Our Zotero user is **hmets**
+
 The password is **#MetS21**
 
 ## Bibliography management
