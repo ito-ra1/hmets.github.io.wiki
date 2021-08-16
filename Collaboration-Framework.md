@@ -13,7 +13,7 @@ The HMetS-WG is preparing a Research Paper for publication at the Data Science J
 
 ## Authorship and Contributions
 
-We will use the [Task Tracking and Author Roles](https://wdsito.sharepoint.com/:x:/s/WDS-ITO/HMetS/ES0S-93MXOJIq-hmLEOGciQBaulxzgILPjy_iNvtQs9brQ?e=6KKQhw) spreadsheet to keep track of author roles and contributions, and our overall progress:
+You are welcome to use the [Task Tracking and Author Roles](https://wdsito.sharepoint.com/:x:/s/WDS-ITO/HMetS/ES0S-93MXOJIq-hmLEOGciQBaulxzgILPjy_iNvtQs9brQ?e=6KKQhw) spreadsheet to keep track of your contributions, and of our overall progress:
 - The 'Tasks' sheet will break the work done into do-able chunks
 - The 'CRediT roles' sheet will be where we keep track of contributions
 
