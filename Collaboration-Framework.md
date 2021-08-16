@@ -5,11 +5,10 @@ The HMetS-WG is preparing a Research Paper for publication at the Data Science J
 
 ## Publication Venue and Preprint Plans
 
-1.	[Data Science Journal](https://datascience.codata.org/about/submissions/):
+[Data Science Journal](https://datascience.codata.org/about/submissions/):
 - Research paper: 8 000 words
 - Publication fees (tbd) due upon acceptance 
 
-2.	Other journals?
 
 ## Authorship and Contributions
 
