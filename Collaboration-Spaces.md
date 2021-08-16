@@ -25,7 +25,7 @@ _Figure 3: To find a code passage in PDF text, and to find a PDF passage in the 
 _Figure 4: Overleaf editor's left-hand panel: The top half has a menu of all files in the project (top). The bottom half shows an outline of the document's section headers._
 
 ![Screenshot of Overleaf editor shows how to toggle between code view and rich text format view](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_04.jpg)
-_Figure 5: It is possible to toggle between the source code view and a rich-text editing mode. Please note that code is commented out with '\%'. For this reason, in common usage, the percent sign must be preceded by an escape character '**\\**'
+_Figure 5: It is possible to toggle between the source code view and a rich-text editing mode. Please note that code is commented out with '\%'. For this reason, in common usage, the percent sign must be preceded by an escape character '**\\**'_
 
 ## 2. Adding Comments
 ![Overleaf screenshot with explanatory text: How to add Google Docs-like comments into text (code view only)](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_05.jpg)
