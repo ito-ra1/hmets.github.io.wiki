@@ -7,7 +7,7 @@ The HMetS-WG is preparing a Research Paper for publication at the Data Science J
 
 1.	[Data Science Journal](https://datascience.codata.org/about/submissions/):
 - Research paper: 8 000 words
-- Publication fees (USD$ 350) due upon acceptance 
+- Publication fees (tbd) due upon acceptance 
 
 2.	Other journals?
 
