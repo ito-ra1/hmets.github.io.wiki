@@ -9,6 +9,8 @@ _Figure 1: Overleaf is linked with a GitHub account where changes can be pushed 
 # Overleaf
 Using Overleaf with the HMetS Writing Group
 
+Before you can edit the document, Overleaf requires you to sign up with or login with a (free) account. Once you're registered, you'll be able to see and edit the file immediately--it's a "secret editing link": anyone who has it may edit.
+
 [LaTeX Cheat Sheet](https://www.overleaf.com/latex/templates/a-quick-guide-to-latex-overleaf-version/bphpqrdgjyqy) (PDF, Overleaf) with the basic markup (= all you'll need) to use LaTeX on Overleaf.
 
 [Overleaf and LaTeX User Manual](https://www.overleaf.com/learn/latex) (at Overleaf.com)
