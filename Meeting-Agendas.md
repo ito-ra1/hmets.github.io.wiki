@@ -2,15 +2,15 @@
 
 ## September 10, 2021
 
-### Housekeeping (recap)
+1. Housekeeping (recap)
 - Collaboration spaces
 - Platform support
 - Meetings
 
-### Discussion
+2. Discussion
 - Group’s feedback
-- Paper: Challenges
-- Paper: Case descriptions (summary)
+- Final list of challenges
+- List of (HMetS-relevant) repository features
 
 ## August 13, 2021
 
