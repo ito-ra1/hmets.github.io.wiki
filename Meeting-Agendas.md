@@ -20,6 +20,8 @@
 
 ## August 13, 2021
 
+[Slides](https://github.com/ito-ra1/hmets.github.io/blob/master/HMetS_WritingGroup.pdf)
+
 1. Intro:
 Our outputs so far. 
 - Overview: [Collaboration Framework](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Framework)
