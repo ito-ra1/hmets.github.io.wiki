@@ -2,15 +2,21 @@
 
 ## September 10, 2021
 
-1. Housekeeping (recap)
-- Collaboration spaces
-- Platform support
-- Meetings
+[Slides](https://docs.google.com/presentation/d/1rH8nEt6eODP7dnZ_LiO41SVomcOjGG9wyiOwU_pWxSk/edit#slide=id.ge9650135f4_0_17)
 
-2. Discussion
-- Group’s feedback
-- Final list of challenges
-- List of (HMetS-relevant) repository features
+1. Housekeeping (recap)
+- [Collaboration spaces](https://github.com/ito-ra1/hmets.github.io/wiki/Collaboration-Spaces)
+- Platform support: email Alicia (ito-ra ät oceannetworks.ca) or book a 1-on-1 appointment [here](https://calendly.com/alicia-urquidi/hmets).
+- [Meetings](https://github.com/ito-ra1/hmets.github.io/wiki/Meetings)
+
+2. Today's goals and outputs
+- Definitive list of challenges
+- Definitive list of (HMetS-relevant) repository characteristics
+
+3. Discussion
+- Group’s feedback (general)
+- Challenges
+- (HMetS-relevant) repository characteristics
 
 ## August 13, 2021
 
