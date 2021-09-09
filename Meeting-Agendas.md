@@ -10,6 +10,7 @@
 ### Discussion
 - Group’s feedback
 - Paper: Challenges
+- Paper: Case descriptions (summary)
 
 ## August 13, 2021
 
