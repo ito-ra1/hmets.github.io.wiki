@@ -7,7 +7,7 @@ _Figure 1: Overleaf is linked with a GitHub account where changes can be pushed 
 - Password: 588758
 
 # Overleaf
-Using Overleaf with the HMetS Writing Group
+Using Overleaf with the HMetS Writing Group: [Go to Overleaf paper](https://www.overleaf.com/project/610afd67dfd09c61c93ae4b3)
 
 Before you can edit the document, Overleaf requires you to sign up with or login with a (free) account. Once you're registered, you'll be able to see and edit the file immediately--it's a "secret editing link": anyone who has it may edit.
 
