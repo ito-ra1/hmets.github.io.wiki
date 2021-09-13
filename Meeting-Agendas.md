@@ -18,6 +18,42 @@
 - Challenges
 - (HMetS-relevant) repository characteristics
 
+### Meeting Notes
+
+R - Robert Downs
+S- Sarah Reay
+J - Juanle Wang
+K - Karen Payne
+A - Alicia
+Q - Qi Xu
+
+- Lessons learned vs Challenges and Opportunities
+R: didn’t see them as lessons learned as written. TBD what exactly “opportunities” entails. Feeling was, wait and see what people do in terms of additional revisions, changes will give insight into where we’re going with this paper as a team. At the moment, not entirely sure where we’re going as a team
+
+- Platform
+R: Been able to use collab platform, found it time-consuming, dealing with platform, but it’s doable
+J: Couldn’t access at the moment (doesn’t have account number), will follow up
+R: One approach that helps: generate pdf and navigate that way is easier. 
+Next steps: try overleaf (using rich text), give feedback, may need to find alternative (i.e. sharepoint)
+R: Clean the document of tracked changes
+
+- Overleaf link supplied onto GitHub
+- List of Challenges we WANT to talk about, give recs for
+Combine: Original users, reach new ones; Making data assets more visible to more diverse uses
+Enable proper reuse, attribution, citation
+Coordinating standards adoption - too complex?
+R: Frame as contributing to standards, adopting separate
+Keep these two ideas together, label it as something more general, describe in the text
+“Standards Coordination”: coordinating externally or internally, discuss phases of adoption
+Project funding and resources - Too vague?
+Keeping track of who is using products
+Balancing openness and data protection
+Limitations of a harvesting strategy for discovery
+
+Moving forward: 
+- Alter headers and work within these ideas
+- List of features of repository characteristics that impact community
+
 ## August 13, 2021
 
 [Slides](https://github.com/ito-ra1/hmets.github.io/blob/master/HMetS_WritingGroup.pdf)
