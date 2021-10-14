@@ -1,5 +1,21 @@
 # Agendas and Notes
 
+## October 15, 2021
+
+[Slides]
+1. First draft of Introduction, Methodology and Use Cases sections. Please add edits/send feedback to section 1 by **October 22**.
+
+2. Discuss: What challenges/lessons should the paper cover?
+- What we have: Set of challenges mentioned by individual repositories, with recommendations on how to approach them
+- Nice to have: Lessons learned from a global look over all use cases. Example (what emerges from part 1): Regional development/shared networks appear to foster similar technical solutions, ergo: cross-network engagement spaces seem to promote harmonizing approaches, away from niches, towards wider interoperability. Fazit: Engagement with orgs like WDS, CODATA, as well as regional networks does pay off (needs testing ofc, but it's a thesis that emerges from these use cases). 
+
+3. Decision: Where/how to publish the full repository profiles as supplementary material.
+Options:
+- Supplementary file/appendix with the Data Science Journal (if accepted)
+- Zenodo
+- WDS-ITO's website
+- Other?
+
 ## September 10, 2021
 
 [Slides](https://docs.google.com/presentation/d/1rH8nEt6eODP7dnZ_LiO41SVomcOjGG9wyiOwU_pWxSk/edit#slide=id.ge9650135f4_0_17)
