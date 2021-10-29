@@ -2,7 +2,7 @@
 
 ## October 15, 2021
 
-[Slides]
+[Slides](https://github.com/ito-ra1/hmets.github.io/blob/master/2021-10-15_HMetS_WritingGroup3.pdf)
 1. First draft of Introduction, Methodology and Use Cases sections. Please add edits/send feedback to section 1 by **October 22**.
 
 2. Discuss: What challenges/lessons should the paper cover?
