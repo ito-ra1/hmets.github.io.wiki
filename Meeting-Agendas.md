@@ -30,19 +30,14 @@ Affects how you apply the resources you have
 How to represent this topic graphically? AD to include this in diagram
 
 KP: Is that covered under "continuing to serve original users while reaching new ones" or “Standards Coordination?”
-AD: Yes, this covers grey, brown, yellow challenges below: 
-
-
-AD: maybe evolving technology can take the position of a large, overarching challenge in this paper
-
+AU: Yes, this covers grey, brown, yellow challenges below: 
+AU: maybe evolving technology can take the position of a large, overarching challenge in this paper
 RD: How does the community affect the adoption of technology/standards? Community is on a trajectory. 
 KP: In agreement, this could be a narrative that defines the challenges facing harvestable metadata services
-
 AC: Evolving technology is spreading everywhere, role of repositories is to provide data to users efficiently; very susceptible to new technologies
 Impact of evolving technology is everywhere
 Examples of this abound, the cost of being “first” and having to retroactively adapt to the standards that prevailed in the larger communities arena
 ISGI ‘s goal is to share data and serve users more effectively, be more efficient; focus on some particular consumers. ISGI’s data products are extremely specific.
-
 KP/AC: Lots of bridging between these three themes (“Demonstrating success”, “Policy”, “Evolving Tech”
 
 Skill Development and Data Center Challenges
@@ -57,15 +52,10 @@ Inside
 Policy: how to balance openness and data protection/IP? 
 Quality Control is critical, dealing different formats/resolution/dealing with heterogeneity in general
 Very few skilled individuals in practice in science, technology, engineering -> need to develop skill sets
-
 RD: Skill development, repositories have to continually improve, develop skills over time to meet challenges
-
 Other Notes
 RD: Separate goals/Challenges in diagram
-
 AC: Aim for [repo] is to efficiently serve the current user base; better metadata formats, etc. 
-
-
 
 3. Decision: Where/how to publish the full repository profiles as supplementary material.
 Options:
@@ -77,19 +67,15 @@ Options:
 Decision: Where/how to publish the full repository profiles as supplementary material. 
 Nov 26: Holiday in the U.S. Change meeting date to Dec 2nd
 AC: Zenodo is not a longstanding data repository; many limits; would prefer not to use
-
 RD: Fixture is better, may use institution repo, etc. However: Will people even read the supplementary information? If we publish it separately, we should have a summary, provide context for document.
 Keep all profiles together; don’t publish them separately
-
 KP: I like the idea of a supplementary file. Wouldn't the 'supplementary file' be published alongside the journal article? It would be published alongside the journal paper. 
-
 AC: We need to look into the appendix/supplementary document, what does the journal expect? 
 
-AD/LC: Could we publish profiles as their own paper? LC: I think my website would be appropriate. 
+AU/LC: Could we publish profiles as their own paper? LC: I think my website would be appropriate. 
 
 KP: Under normal circumstances I would be open to a second journal article but my sense is that it wouldn't get done before the end of our current funding cycle. I think it would bog things down and create an unnecessary complication. I would prefer to use the case studies as an appendix to the core journal submission
-
-AD to look into what a supplementary document entails, but hold off on sending pdf. The group will make a decision based on what’s most feasible. 
+AU to look into what a supplementary document entails, but hold off on sending pdf. The group will make a decision based on what’s most feasible. 
 
 ## September 10, 2021
 
@@ -112,15 +98,10 @@ AD to look into what a supplementary document entails, but hold off on sending p
 ### Meeting Notes
 
 R - Robert 
-
 S- Sarah Reay
-
 J - Juanle Wang
-
 K - Karen Payne
-
 A - Alicia Urquidi
-
 Q - Qi Xu
 
 **Lessons learned vs Challenges and Opportunities**
