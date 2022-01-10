@@ -22,4 +22,4 @@
 |7|_Checkpoint_|_WG_|_**October 22**_|_Deadline for status updates. Questions, and concerns to be addressed by CWG_|
 |8|**Meeting**|CWG|**November 6**|Review current draft, statements of contribution, acknowledgements, other details.|
 |9|**Meeting**|CWG|**December 3**|Review current draft, statements of contribution, acknowledgements, other details.|
-|8|**Meeting**|CWG|**November 6**|Review current draft, statements of contribution, acknowledgements, other details.|
+|10|**Meeting**|CWG|**January 14**|Review final draft, statements of contribution, acknowledgements, other details. Final meeting pre-submission.|
