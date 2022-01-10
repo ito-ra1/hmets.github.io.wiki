@@ -1,15 +1,21 @@
 # Agendas and Notes
 
-## October 15, 2021
+## December 3, 2021
+[Slides](https://docs.google.com/presentation/d/1N5QFHIWvhD1FHsX_3O7AcZk4bSK6ud5hnv0HPu2WyWE/edit)
 
+## November 5, 2021
+[Slides](https://docs.google.com/presentation/d/1FbBKj1F3AUCo37d3s1aJGpQFWRjic0emjje57v69vbw/edit?usp=sharing)
+
+## October 15, 2021
 [Slides](https://github.com/ito-ra1/hmets.github.io/blob/master/2021-10-15_HMetS_WritingGroup3.pdf)
-Present: 
-Alicia Urquidi Diaz (AD)
-Robert Downs (RD)
-Qi Xu (QX)
-Lui Chuang (LC)
-Karen Payne (KP)
-Aude Chambodut  (AC)
+
+Attendees: 
+* Alicia Urquidi Diaz (AD)
+* Robert Downs (RD)
+* Qi Xu (QX)
+* Lui Chuang (LC)
+* Karen Payne (KP)
+* Aude Chambodut  (AC)
 
 1. First draft of Introduction, Methodology and Use Cases sections. Please add edits/send feedback to section 1 by **October 22**.
 
