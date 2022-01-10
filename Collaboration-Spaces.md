@@ -45,10 +45,6 @@ _Figure 8: If you also would like to save a version to GitHub, you can do so thr
 ![Screenshot shows how Overleaf syncs from Zotero library](https://github.com/ito-ra1/hmets.github.io/blob/master/Intro%20to%20Overleaf_Page_08.jpg)
 _Figure 9: Overleaf and Zotero are synced: Overleaf grabs the project's bibliographic metadata from our dedicated Zotero account, [hmets](https://www.zotero.org/hmets/library). The resulting .bib file is built into the LaTeX (.tex) file via [BibLaTeX](http://linorg.usp.br/CTAN/macros/latex/contrib/biblatex/doc/biblatex.pdf), and it can be updated with new changes to the library with one click._
 
-Our Zotero user is **hmets**
-
-The password is **#MetS21**
-
 ## Bibliography management
 To add citations to the text, you have a few options:
 1. Log in to the Zotero account directly and add the records you need to the user library "My Library" (_not_ the group library). After that, update the `references.bib` file in Overleaf for your references to appear in the `\cite{}` drop-down menu.
